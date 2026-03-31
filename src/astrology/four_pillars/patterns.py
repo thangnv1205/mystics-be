@@ -1,0 +1,1 @@
+# Ge Ju (Chart Patterns)

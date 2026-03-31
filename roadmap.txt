@@ -1,0 +1,35 @@
+# Mysticím Backend - Product Roadmap (Eastern Mysticism Port)
+
+## Giai đoạn 1: Core Base Features (Hoàn thành)
+- [x] Tính toán Tứ Trụ cơ bản (Can, Chi, Nạp Âm).
+- [x] Tính điểm Ngũ Hành.
+- [x] Cách cục (Geju) cơ bản (10 thần & Cách đặc biệt: Kiến Lộc/Dương Nhận).
+- [x] Đại Vận (Da Yun) 10 năm.
+- [x] Tích hợp AI Interpretation qua Gemini (hoặc mock).
+
+## Giai đoạn 2: Advanced Astrological Features (Đang triển khai)
+- [ ] Vòng Trường Sinh (`twelve_stages.py`): 12 States of Life.
+- [ ] Tính Thân Vượng / Thân Nhược: Thuật toán so sánh Ngũ Hành tương sinh tương khắc với Nhật Chủ (`five_elements.py`).
+- [ ] Xác định Dụng Thần / Hỷ Thần: Dựa vào độ Vượng Nhược (`pathology_medicine.py`).
+- [ ] Lưu Niên (Liu Nian): Trả về chi tiết từng năm trong mỗi Đại Vận (`annual_pillars.py`).
+- [ ] Bổ sung Thần Sát (Shen Sha): Khôi Canh, Tuần Không, Mộc Dục, Hoa Cái (`special_stars.py`).
+- [ ] Các Sách Kinh Điển: (`essence_of_heaven.py`, `true_principles.py`, `priceless_gold.py`)
+- [ ] Cung Phi / Bát Trạch: Mệnh quái theo năm sinh và giới tính.
+
+## Phần 3: Ứng Dụng Khác (Translations)
+- [ ] Hợp Hôn (`src/astrology/compatibility/synastry.py`): Thuật toán so khớp 2 lá số bát tự.
+- [ ] Kịch Dịch (`src/iching/oracle.py`): Gieo quẻ Kinh Dịch.
+- [ ] AI Consultant (`src/services/openrouter_service.py`): Cải tiến prompt với Dữ liệu Gợi ý Câu hỏi.
+- [ ] Lịch Vạn Sự (`src/almanac/`): Tính ngày giờ hoàng đạo, hắc đạo, nhị thập bát tú, thập nhị kiến trừ.
+- [ ] Văn Khấn Nôm (`src/prayers/`): Hệ thống văn khấn cổ truyền theo chủ đề (Lễ Tết, Mùng 1, Rằm, Giỗ).
+- [ ] Gia Phả & Mộ Tổ (`src/genealogy/`): Lưu trữ cây gia phả, phân nhánh họ tộc, tọa độ và phong thủy mộ tổ, nhắc lịch ngày giỗ (Âm lịch).
+- [ ] Phong Thủy (`src/feng_shui/`): Bát Trạch, Huyền Không Phi Tinh, Thước Lỗ Ban.
+- [ ] Tử Vi Đẩu Số (`src/ziwei/`): Lập lá số tử vi 108 sao và 12 cung.
+- [ ] Trạch Nhật (`src/date_selection/`): Xem ngày tốt xấu cá nhân hóa (Đổng Công Trạch Nhật).
+- [ ] Danh Xưng Học (`src/onomastics/`): Đặt tên công ty, con cái theo Ngũ Hành, Dụng Thần.
+- [ ] Nhân Tướng Học AI (`src/physiognomy/`): Phân tích khuôn mặt và chỉ tay qua Vision API.
+- [ ] Nhịp Sinh Học (`src/biorhythm/`): Tính toán nhịp điệu sinh học (Thể chất, Tình cảm, Trí tuệ).
+
+## Phần 4: APIs & System Services
+- [ ] Modular API routes: `astrology_routes.py`, `oracle_routes.py`, `consultant_routes.py`, `almanac_routes.py`, `prayer_routes.py`, `genealogy_routes.py`, `feng_shui_routes.py`, `ziwei_routes.py`, `date_selection_routes.py`, `onomastics_routes.py`, `physiognomy_routes.py`, `biorhythm_routes.py`.
+- [ ] Integration with Database and Caching.
